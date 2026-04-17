@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_home_cyber_gradient"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <View
+        android:id="@+id/cornerTopLeft"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginStart="22dp"
+        android:layout_marginTop="18dp"
+        android:background="@android:color/transparent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/cornerTopLine"
+        android:layout_width="14dp"
+        android:layout_height="1dp"
+        android:background="#5500D9FF"
+        app:layout_constraintStart_toStartOf="@id/cornerTopLeft"
+        app:layout_constraintTop_toTopOf="@id/cornerTopLeft" />
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="14dp"
+        android:background="#5500D9FF"
+        app:layout_constraintStart_toStartOf="@id/cornerTopLeft"
+        app:layout_constraintTop_toTopOf="@id/cornerTopLeft" />
+
+    <View
+        android:id="@+id/cornerBottomRight"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginEnd="22dp"
+        android:layout_marginBottom="20dp"
+        android:background="@android:color/transparent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <View
+        android:layout_width="14dp"
+        android:layout_height="1dp"
+        android:background="#3300D9FF"
+        app:layout_constraintBottom_toBottomOf="@id/cornerBottomRight"
+        app:layout_constraintEnd_toEndOf="@id/cornerBottomRight" />
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="14dp"
+        android:background="#3300D9FF"
+        app:layout_constraintBottom_toBottomOf="@id/cornerBottomRight"
+        app:layout_constraintEnd_toEndOf="@id/cornerBottomRight" />
+
+    <LinearLayout
+        android:id="@+id/topStatusRow"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="18dp"
+        android:layout_marginEnd="28dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.18"
+            android:text="@string/welcome_top_label"
+            android:textColor="#66FFFFFF"
+            android:textSize="10sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="6dp"
+                android:layout_height="6dp"
+                android:background="@drawable/bg_home_secure_dot" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.12"
+                android:text="@string/welcome_top_secure"
+                android:textColor="#66FFFFFF"
+                android:textSize="10sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/headerRow"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="28dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/topStatusRow">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:adjustViewBounds="true"
+                android:contentDescription="@null"
+                android:src="@drawable/logo" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-black"
+                    android:letterSpacing="0.22"
+                    android:text="@string/welcome_brand_main"
+                    android:textColor="@color/home_cyber_primary"
+                    android:textSize="28sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.18"
+                    android:text="@string/welcome_brand_sub"
+                    android:textColor="#B3FFFFFF"
+                    android:textSize="10sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_home_support_pill"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.12"
+            android:paddingStart="14dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="8dp"
+            android:text="@string/welcome_badge"
+            android:textColor="@color/home_cyber_cyan"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/homeViz"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="6dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        app:layout_constraintBottom_toTopOf="@id/bottomPanel"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerRow">
+
+        <com.example.txdxsecurewifi.onboarding.ui.SignalFlowView
+            android:id="@+id/signalFlowView"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:id="@+id/scanline"
+            android:layout_width="0dp"
+            android:layout_height="2dp"
+            android:alpha="0.85"
+            android:background="@drawable/bg_home_scanline"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <FrameLayout
+            android:id="@+id/centralOrb"
+            android:layout_width="154dp"
+            android:layout_height="154dp"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.47">
+
+            <View
+                android:id="@+id/pulseRingOne"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_home_pulse_ring" />
+
+            <View
+                android:id="@+id/pulseRingTwo"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_home_pulse_ring" />
+
+            <View
+                android:id="@+id/pulseRingThree"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_home_pulse_ring" />
+
+            <View
+                android:id="@+id/rotRingOuter"
+                android:layout_width="142dp"
+                android:layout_height="142dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_home_rot_ring_secondary" />
+
+            <View
+                android:id="@+id/rotRingDashed"
+                android:layout_width="126dp"
+                android:layout_height="126dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_home_rot_ring_dashed" />
+
+            <View
+                android:id="@+id/rotRingInner"
+                android:layout_width="112dp"
+                android:layout_height="112dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_home_rot_ring_primary" />
+
+            <FrameLayout
+                android:id="@+id/coreShield"
+                android:layout_width="92dp"
+                android:layout_height="92dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_home_orb_core"
+                android:elevation="10dp"
+                android:padding="24dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_wifi_signal"
+                    app:tint="@color/home_cyber_cyan" />
+            </FrameLayout>
+        </FrameLayout>
+
+        <LinearLayout
+            android:id="@+id/nodeCompany"
+            android:layout_width="84dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_home_node_cyber_idle"
+            android:elevation="8dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="8dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_marginTop="18dp">
+
+            <ImageView
+                android:id="@+id/iconCompany"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_business_node"
+                app:tint="@color/home_cyber_primary" />
+
+            <TextView
+                android:id="@+id/textNodeCompany"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.08"
+                android:text="@string/home_node_company"
+                android:textColor="@color/home_cyber_secondary"
+                android:textSize="10sp" />
+
+            <TextView
+                android:id="@+id/textNodeCompanyTick"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:alpha="0"
+                android:fontFamily="sans-serif-black"
+                android:text="@string/home_node_ok"
+                android:textColor="@color/home_cyber_success"
+                android:textSize="9sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nodeConfig"
+            android:layout_width="84dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="18dp"
+            android:background="@drawable/bg_home_node_cyber_idle"
+            android:elevation="8dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="8dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="10dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.47">
+
+            <ImageView
+                android:id="@+id/iconConfig"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_config_node"
+                app:tint="@color/home_cyber_primary" />
+
+            <TextView
+                android:id="@+id/textNodeConfig"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.08"
+                android:text="@string/home_node_config"
+                android:textColor="@color/home_cyber_secondary"
+                android:textSize="10sp" />
+
+            <TextView
+                android:id="@+id/textNodeConfigTick"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:alpha="0"
+                android:fontFamily="sans-serif-black"
+                android:text="@string/home_node_ok"
+                android:textColor="@color/home_cyber_success"
+                android:textSize="9sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nodeProfile"
+            android:layout_width="84dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
+            android:background="@drawable/bg_home_node_cyber_idle"
+            android:elevation="8dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="8dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="10dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.47">
+
+            <ImageView
+                android:id="@+id/iconProfile"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_profile_node"
+                app:tint="@color/home_cyber_primary" />
+
+            <TextView
+                android:id="@+id/textNodeProfile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.08"
+                android:text="@string/home_node_profile"
+                android:textColor="@color/home_cyber_secondary"
+                android:textSize="10sp" />
+
+            <TextView
+                android:id="@+id/textNodeProfileTick"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:alpha="0"
+                android:fontFamily="sans-serif-black"
+                android:text="@string/home_node_ok"
+                android:textColor="@color/home_cyber_success"
+                android:textSize="9sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nodeCertificate"
+            android:layout_width="84dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/bg_home_node_cyber_idle"
+            android:elevation="8dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="8dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="10dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <ImageView
+                android:id="@+id/iconCertificate"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_certificate_node"
+                app:tint="@color/home_cyber_primary" />
+
+            <TextView
+                android:id="@+id/textNodeCertificate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.08"
+                android:text="@string/home_node_certificate"
+                android:textColor="@color/home_cyber_secondary"
+                android:textSize="10sp" />
+
+            <TextView
+                android:id="@+id/textNodeCertificateTick"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:alpha="0"
+                android:fontFamily="sans-serif-black"
+                android:text="@string/home_node_ok"
+                android:textColor="@color/home_cyber_success"
+                android:textSize="9sp" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:id="@+id/bottomPanel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_home_console_panel"
+        android:orientation="vertical"
+        android:paddingStart="28dp"
+        android:paddingTop="22dp"
+        android:paddingEnd="28dp"
+        android:paddingBottom="30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/pip1"
+                android:layout_width="0dp"
+                android:layout_height="4dp"
+                android:layout_weight="1"
+                android:background="#19FFFFFF" />
+
+            <View
+                android:id="@+id/pip2"
+                android:layout_width="0dp"
+                android:layout_height="4dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:background="#19FFFFFF" />
+
+            <View
+                android:id="@+id/pip3"
+                android:layout_width="0dp"
+                android:layout_height="4dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:background="#19FFFFFF" />
+
+            <View
+                android:id="@+id/pip4"
+                android:layout_width="0dp"
+                android:layout_height="4dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:background="#19FFFFFF" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_home_step_chip"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="10dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="4dp">
+
+            <TextView
+                android:id="@+id/textStepNumber"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:background="@drawable/bg_home_step_number"
+                android:fontFamily="sans-serif-black"
+                android:gravity="center"
+                android:text="1"
+                android:textColor="@color/home_cyber_orange"
+                android:textSize="9sp" />
+
+            <TextView
+                android:id="@+id/textStepLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.12"
+                android:text="@string/welcome_step_chip_1"
+                android:textColor="@color/home_cyber_cyan"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textStatusMain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="sans-serif-black"
+            android:letterSpacing="0.04"
+            android:text="@string/welcome_status_intro"
+            android:textColor="@color/home_cyber_primary"
+            android:textSize="26sp" />
+
+        <TextView
+            android:id="@+id/textStatusSub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:fontFamily="sans-serif"
+            android:text="@string/welcome_status_intro_sub"
+            android:textColor="@color/home_cyber_secondary"
+            android:textSize="13sp" />
+
+        <FrameLayout
+            android:id="@+id/progressTrack"
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_home_progress_track">
+
+            <View
+                android:id="@+id/progressFill"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_home_progress_fill"
+                android:scaleX="0" />
+        </FrameLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonStartDemo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/bg_home_cta_disabled"
+            android:fontFamily="sans-serif-black"
+            android:letterSpacing="0.2"
+            android:paddingTop="17dp"
+            android:paddingBottom="17dp"
+            android:text="@string/welcome_cta_wait"
+            android:textAllCaps="false"
+            android:textColor="#36FFFFFF"
+            android:textSize="15sp"
+            app:backgroundTint="@null" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

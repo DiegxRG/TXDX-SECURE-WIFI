@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">TXDX Secure WiFi</string>
+
+    <string name="splash_title">TXDX Secure WiFi</string>
+    <string name="splash_subtitle">Acceso corporativo seguro</string>
+
+    <string name="welcome_badge">Soporte TI</string>
+    <string name="welcome_title">Iniciando conexion</string>
+    <string name="welcome_subtitle">Conectando con el backend corporativo...</string>
+    <string name="welcome_cta">Continuar</string>
+    <string name="welcome_cta_wait">Verificando...</string>
+    <string name="welcome_cta_ready">Continuar</string>
+    <string name="welcome_secure_tag">Nucleo seguro</string>
+    <string name="welcome_feature_one">Empresa</string>
+    <string name="welcome_feature_two">Configuracion</string>
+    <string name="welcome_feature_three">Certificados</string>
+    <string name="welcome_quick_qr">QR</string>
+    <string name="welcome_quick_code">Codigo</string>
+    <string name="welcome_quick_email">Correo</string>
+    <string name="welcome_status_intro">Iniciando conexion</string>
+    <string name="welcome_status_intro_sub">Conectando con el backend corporativo...</string>
+    <string name="welcome_status_company">Buscando empresa</string>
+    <string name="welcome_status_company_sub">Consultando tenant corporativo</string>
+    <string name="welcome_status_config">Obteniendo config. WiFi</string>
+    <string name="welcome_status_config_sub">Descargando parametros de red seguros</string>
+    <string name="welcome_status_certificate">Verificando CA-ROOT</string>
+    <string name="welcome_status_certificate_sub">Validando dominio y cadena de confianza</string>
+    <string name="welcome_status_profile">Configurando perfil</string>
+    <string name="welcome_status_profile_sub">Instalando autenticacion 802.1X</string>
+    <string name="welcome_status_ready">Conexion segura</string>
+    <string name="welcome_status_ready_sub">Tu equipo esta protegido y listo para continuar</string>
+    <string name="welcome_top_label">TXDX LINK</string>
+    <string name="welcome_top_secure">CORPORATIVO / SEGURO</string>
+    <string name="welcome_brand_main">TXDX</string>
+    <string name="welcome_brand_sub">Secure WiFi</string>
+    <string name="welcome_step_chip_1">Identificando empresa</string>
+    <string name="welcome_step_chip_2">Descargando configuracion</string>
+    <string name="welcome_step_chip_3">Validando certificados</string>
+    <string name="welcome_step_chip_4">Instalando perfil 802.1X</string>
+    <string name="welcome_step_complete">Conexion completada</string>
+
+    <string name="access_title">Elige tu acceso</string>
+    <string name="access_subtitle">Primero identifica tu tenant corporativo. Microsoft sera el acceso principal para obtener el perfil seguro.</string>
+    <string name="access_microsoft_tag">Acceso recomendado</string>
+    <string name="access_microsoft_title">Continuar con Microsoft</string>
+    <string name="access_microsoft_body">Inicia sesion para validar empresa, resolver tenant y recibir desde backend el CA-ROOT y perfil WiFi.</string>
+    <string name="access_microsoft_hint">diego@aenza.com</string>
+    <string name="access_microsoft_button">Continuar con Microsoft</string>
+    <string name="access_microsoft_chip_one">Tenant</string>
+    <string name="access_microsoft_chip_two">CA-ROOT</string>
+    <string name="access_microsoft_chip_three">802.1X</string>
+    <string name="access_other_methods">Otros accesos</string>
+    <string name="access_qr_title">Escanear QR</string>
+    <string name="access_qr_body">Usalo si TI te entrego un QR de onboarding.</string>
+    <string name="access_qr_button">Usar QR</string>
+    <string name="access_code_title">Codigo de empresa</string>
+    <string name="access_code_body">Escribe el codigo si tu empresa no usa inicio por Microsoft.</string>
+    <string name="access_code_hint">AENZA</string>
+    <string name="access_code_button">Usar codigo</string>
+    <string name="access_email_title">Correo corporativo</string>
+    <string name="access_email_body">Usa tu correo para identificar la empresa.</string>
+    <string name="access_email_hint">nombre@empresa.com</string>
+    <string name="access_email_button">Continuar</string>
+
+    <string name="summary_title">Perfil listo</string>
+    <string name="summary_subtitle">Revisa los datos principales antes de continuar.</string>
+    <string name="summary_action">Configurar perfil</string>
+    <string name="summary_change_method">Cambiar acceso</string>
+    <string name="summary_security_title">Seguridad</string>
+    <string name="summary_security_body">Dominio validado, CA-ROOT asignada y parametros listos para 802.1X.</string>
+
+    <string name="provisioning_title">Configurando acceso</string>
+    <string name="provisioning_subtitle">Estamos preparando tu perfil corporativo.</string>
+    <string name="provisioning_live_tag">Proceso seguro</string>
+
+    <string name="success_title">Todo listo</string>
+    <string name="success_subtitle">Tu perfil corporativo ya quedo preparado para el siguiente paso de autenticacion.</string>
+    <string name="success_restart">Ir al inicio</string>
+    <string name="success_change_method">Usar otro acceso</string>
+    <string name="success_tag">Perfil corporativo activo</string>
+
+    <string name="label_resolver">Origen</string>
+    <string name="label_method">Metodo</string>
+    <string name="label_company">Empresa</string>
+    <string name="label_ssid">SSID</string>
+    <string name="label_eap">EAP</string>
+    <string name="label_phase2">Fase 2</string>
+    <string name="label_domain">Dominio</string>
+    <string name="label_certificate">CA-ROOT</string>
+    <string name="label_tls">TLS</string>
+    <string name="label_identity">Identidad</string>
+    <string name="label_support">Soporte</string>
+
+    <string name="home_node_company">Empresa</string>
+    <string name="home_node_config">Config.</string>
+    <string name="home_node_certificate">CA-ROOT</string>
+    <string name="home_node_profile">802.1X</string>
+    <string name="home_node_ok">OK</string>
+    <string name="home_focus_validation">Dominio</string>
+    <string name="home_focus_profile">CA-ROOT</string>
+    <string name="home_focus_ready">802.1X</string>
+
+    <string name="access_card_qr">QR</string>
+    <string name="access_card_code">Codigo</string>
+    <string name="access_card_email">Correo</string>
+</resources>

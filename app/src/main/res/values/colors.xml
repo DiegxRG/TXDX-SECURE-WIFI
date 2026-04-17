@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="txdx_blue">#2193C2</color>
+    <color name="txdx_blue_deep">#0B4F70</color>
+    <color name="txdx_blue_soft">#174D69</color>
+    <color name="txdx_orange">#F58220</color>
+    <color name="txdx_orange_soft">#6B411E</color>
+    <color name="txdx_surface">#082C3F</color>
+    <color name="txdx_surface_alt">#0B3952</color>
+    <color name="txdx_ink">#FFFFFFFF</color>
+    <color name="txdx_muted">#CFE3EE</color>
+    <color name="txdx_success">#F58220</color>
+    <color name="txdx_success_soft">#6B411E</color>
+    <color name="txdx_warning">#E6A23C</color>
+    <color name="txdx_warning_soft">#FFF2D8</color>
+    <color name="txdx_white">#FFFFFFFF</color>
+    <color name="home_dark">#0F172A</color>
+    <color name="home_dark_panel">#1E293B</color>
+    <color name="home_dark_border">#334155</color>
+    <color name="home_text_primary">#F8FAFC</color>
+    <color name="home_text_secondary">#94A3B8</color>
+    <color name="home_sky">#38BDF8</color>
+    <color name="home_green">#22C55E</color>
+    <color name="home_cyber_bg">#082C3F</color>
+    <color name="home_cyber_surface">#0B3952</color>
+    <color name="home_cyber_panel">#0A3349</color>
+    <color name="home_cyber_border">#4F88A5</color>
+    <color name="home_cyber_primary">#FFFFFFFF</color>
+    <color name="home_cyber_secondary">#D6E7F1</color>
+    <color name="home_cyber_cyan">#0D77A6</color>
+    <color name="home_cyber_blue">#0B4F70</color>
+    <color name="home_cyber_success">#F58220</color>
+    <color name="home_cyber_orange">#F58220</color>
+    <color name="home_cyber_grid">#2D5A73</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
